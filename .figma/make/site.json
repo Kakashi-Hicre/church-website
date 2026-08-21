@@ -1,0 +1,10 @@
+{
+  "description": "Connects church members and visitors with service info, events, ministries, and contact details through a welcoming, easy-to-navigate website.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
